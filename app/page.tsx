@@ -12,7 +12,7 @@ export default function Home() {
 
         <div className= "flex gap-8 text-lg text-white font-lg" >
           <a href="#" className= "hover:text-purple-900 transition duration-200"> Home </a>
-          <a href="#" className= "hover:text-purple-900 transition duration-200"> Shop </a>
+          <a href="/shop" className= "hover:text-purple-900 transition duration-200"> Shop </a>
           <a href="#" className= "hover:text-purple-900 transition duration-200"> About </a>
           <a href="#" className= "hover:text-purple-900 transition duration-200">  Contact </a>
          </div>
