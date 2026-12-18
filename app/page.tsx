@@ -27,16 +27,20 @@ export default function Home() {
 
 
 
-   <div className="bg-purple-200 min-h-screen flex flex-col justify-center items-center">
-    <h1 className= "text-5xl font-bold text-purple-900 tracking-wider " >
+   <div className="bg-cover bg-center min-h-screen flex flex-col   pl-10 "
+   style= {{ 
+    backgroundImage: "url('/images/Perfume.jpeg')"
+   }}
+   >
+    <h1 className= "text-5xl font-bold text-purple-900 tracking-wider mt-65" >
       Lavender Dreams 
     </h1>
 
-    <p className = "text-gray-500 text-xl tracking-wider mt-4">
+    <p className = "text-purple-900 text-xl tracking-wider mt-4">
       A scent full of desire.
     </p>
 
-    <button className = "mt-8 bg-purple-500 text-white px-7 py-4 rounded-full hover:bg-purple-700 transition duration-200">
+    <button className = "mt-6 bg-purple-500 text-white w-60 px-6 py-4 rounded-3xl hover:bg-purple-700 transition duration-200">
       Explore Our Collection 
     </button>
 
