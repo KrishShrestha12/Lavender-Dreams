@@ -3,9 +3,9 @@
 export default function Home() {
   return (
     
-    <div className = "min-h-screen"  style={{ fontFamily: "times new roman" }} > 
+    <div className = "min-h-screen bg-cover bg-center "  style={{ fontFamily: "times new roman" , backgroundImage: "url('/images/Perfume.jpeg')"}} > 
 
-      <nav className = "w-full flex justify-between items-center px-10 py-5 bg-purple-400 ">
+      <nav className = "w-full flex justify-between items-center px-10 py-5  ">
         <h2 className="text-2xl font-bold text-purple-900" >
           Lavender Dreams
         </h2>
@@ -27,12 +27,8 @@ export default function Home() {
 
 
 
-   <div className="bg-cover bg-center min-h-screen flex flex-col   pl-10 "
-   style= {{ 
-    backgroundImage: "url('/images/Perfume.jpeg')"
-   }}
-   >
-    <h1 className= "text-5xl font-bold text-purple-900 tracking-wider mt-65" >
+   <div className="bg-cover bg-center min-h-screen flex flex-col   pl-10 ">
+    <h1 className= "text-5xl font-bold text-purple-900 tracking-wider mt-70" >
       Lavender Dreams 
     </h1>
 
