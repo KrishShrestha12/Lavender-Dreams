@@ -119,7 +119,60 @@ export default function page() {
                 </button>
             </div>
 
-            
+            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+
+                <img 
+                src= "/images/Mellow-20ml.jpeg"
+                alt="Mellow 20ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Mellow 20ml
+                </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 500
+
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
+                </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
+            </div>
+
+            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+
+                <img 
+                src= "/images/Magnetic-20ml.jpeg"
+                alt="Magnetic 20ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Magnetic 20ml
+                </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 500
+
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
+                </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
+            </div>
+
+
+
+
+
 
 
 
