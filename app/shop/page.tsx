@@ -16,14 +16,14 @@ export default function page() {
 
 
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 px-12 max-w-6xl mx-auto">
 
-            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Mellow-100ml.jpeg"
                 alt="Meloow 100ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full object-contain rounded-xl"></img>
 
                 <h2 className="text-gray-700 mt-3">
                     Mellow 100ml
@@ -43,7 +43,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Amber-100ml.jpeg"
@@ -69,7 +69,7 @@ export default function page() {
             </div>
 
 
-             <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+             <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Royal-20ml.jpeg"
@@ -94,7 +94,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Velvet-20ml.jpeg"
@@ -119,7 +119,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Mellow-20ml.jpeg"
@@ -143,8 +143,9 @@ export default function page() {
                     Add to cart
                 </button>
             </div>
+            
 
-            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center">
 
                 <img 
                 src= "/images/Magnetic-20ml.jpeg"
