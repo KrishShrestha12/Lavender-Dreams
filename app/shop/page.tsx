@@ -2,7 +2,8 @@ import React from 'react'
 
 export default function page() {
   return (
-    <div>
+    <div className="bg-purple-200">
+         <div>
         <h1 className="text-5xl font-bold text-purple-900 text-center">
             Our Collection
 
@@ -16,9 +17,19 @@ export default function page() {
 
             <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
 
-                <h2>
-                    Mellow 200ml
+                <img 
+                src= "/images/Mellow-100ml.jpeg"
+                alt="Meloow 100ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Mellow 100ml
                 </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 2000
+
+                </p>
             </div>
 
             
@@ -29,6 +40,9 @@ export default function page() {
 
     </div>
 
+
+    </div>
+   
     
 
 
