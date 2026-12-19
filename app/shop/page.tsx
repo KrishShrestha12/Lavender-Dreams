@@ -60,7 +60,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                    A rich, golden-warm fragrance that wraps you in deep comfort and timeless elegance.
                 </p>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
@@ -86,7 +86,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                   A crisp, confident fragrance crafted for sharp everyday presence and effortless elegance.
                 </p>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
@@ -111,7 +111,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                    A smooth, expressive fragrance balancing soft sweetness with modern allu
                 </p>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
@@ -136,7 +136,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                    A warm, golden-toned scent that blends relaxed comfort with quiet refinement.
                 </p>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
@@ -161,7 +161,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                    A bold, captivating fragrance built to turn heads and leave a lasting trail.
                 </p>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
