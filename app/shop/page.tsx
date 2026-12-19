@@ -14,7 +14,9 @@ export default function page() {
             Descover your signature scent.
         </p>
 
-        <div className="grid grid-cols-5 gap-8 mt-12">
+
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 px-6">
 
             <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
 
@@ -35,7 +37,97 @@ export default function page() {
                 <p className="text-gray-600 text-sm mt-1">
                     A refreshing fragnace for your everyday moments.
                 </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
             </div>
+
+            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+
+                <img 
+                src= "/images/Amber-100ml.jpeg"
+                alt="Amber 100ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Amber 100ml
+                </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 2000
+
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
+                </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
+            </div>
+
+
+             <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+
+                <img 
+                src= "/images/Royal-20ml.jpeg"
+                alt="Royal 20ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Royal 20ml
+                </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 500
+
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
+                </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
+            </div>
+
+            <div className="bg-purple-200 rounded-2xl shad0w-lg p-5 text-center">
+
+                <img 
+                src= "/images/Velvet-20ml.jpeg"
+                alt="Velvet 20ml"
+                className="w-full  object-contain rounded-xl"></img>
+
+                <h2 className="text-gray-700 mt-3">
+                    Velvet 20ml
+                </h2>
+
+                <p className="text-purple-800 text-m mt-1">
+                    Rs. 500
+
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
+                </p>
+
+                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                    Add to cart
+                </button>
+            </div>
+
+            
+
+
+
+
+            
+
+
+            
 
             
         </div>
