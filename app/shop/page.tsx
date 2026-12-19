@@ -2,7 +2,8 @@ import React from 'react'
 
 export default function page() {
   return (
-    <div className="bg-purple-200">
+
+    <div className="bg-purple-200" style={{fontFamily: "times new roman"}} >
          <div>
         <h1 className="text-5xl font-bold text-purple-900 text-center">
             Our Collection
@@ -29,6 +30,10 @@ export default function page() {
                 <p className="text-purple-800 text-m mt-1">
                     Rs. 2000
 
+                </p>
+
+                <p className="text-gray-600 text-sm mt-1">
+                    A refreshing fragnace for your everyday moments.
                 </p>
             </div>
 
