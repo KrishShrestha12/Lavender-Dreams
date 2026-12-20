@@ -203,6 +203,26 @@ export default function page() {
         </div>
 
 
+                <div className="mt-20 px-12 py-16 text-center">
+
+                    <h2 className="text-4xl text-purple-900 font-bold">
+                        Discover the Art of Fragrance
+                    </h2>
+
+                    <p className="text-xl mt-4 text-gray-600">
+                        Every scent tells a story. Make yours unforgettable.
+                    </p>
+
+                    <img 
+                    src= "/images/Model-curly.jpeg"
+                    className="w-sm rounded-2xl max-w-4xl mt-8 mx-auto "
+                    > 
+                    </img>
+
+
+
+                </div>
+
 
 
     </div>
