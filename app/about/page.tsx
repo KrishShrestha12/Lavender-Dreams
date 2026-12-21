@@ -98,87 +98,8 @@ export default function About() {
          </div>
     </div>
 
+    
 
-{/* Why Choose Us */}
-<div className="py-20 px-10 bg-white text-center">
-
-  <p className="text-purple-600 tracking-widest text-sm">
-    THE LAVENDER DREAMS EXPERIENCE
-  </p>
-
-  <h2 className="text-4xl font-bold text-purple-950 mt-4">
-    Why Choose Lavender Dreams?
-  </h2>
-
-  <p className="text-gray-600 text-lg max-w-2xl mx-auto mt-5">
-    We believe every fragrance tells a story.
-    Our goal is to help you find a scent that feels truly yours.
-  </p>
-
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-14">
-
-    {/* Card 1 */}
-    <div className="bg-purple-50 p-8 rounded-2xl hover:shadow-xl transition duration-300">
-      <h3 className="text-2xl font-bold text-purple-900">
-        Curated Fragrances
-      </h3>
-      <p className="text-gray-600 mt-4 leading-relaxed">
-        Explore a carefully selected range of fragrances
-        from different perfume brands.
-      </p>
-    </div>
-
-    {/* Card 2 */}
-    <div className="bg-purple-50 p-8 rounded-2xl hover:shadow-xl transition duration-300">
-      <h3 className="text-2xl font-bold text-purple-900">
-        Quality Selection
-      </h3>
-      <p className="text-gray-600 mt-4 leading-relaxed">
-        Discover perfumes selected to bring you
-        enjoyable fragrance experiences.
-      </p>
-    </div>
-
-    {/* Card 3 */}
-    <div className="bg-purple-50 p-8 rounded-2xl hover:shadow-xl transition duration-300">
-      <h3 className="text-2xl font-bold text-purple-900">
-        Every Occasion
-      </h3>
-      <p className="text-gray-600 mt-4 leading-relaxed">
-        Find fragrances for everyday moments,
-        special occasions and everything in between.
-      </p>
-    </div>
-
-  </div>
-</div>
-
-
-
-{/* Explore Our Collection */}
-<div className="bg-purple-950 text-center py-20 px-6">
-
-  <p className="text-purple-300 tracking-widest text-sm">
-    FIND YOUR SIGNATURE SCENT
-  </p>
-
-  <h2 className="text-4xl font-bold text-white mt-5">
-    Your Next Favourite Fragrance Awaits
-  </h2>
-
-  <p className="text-purple-200 text-lg max-w-2xl mx-auto mt-6 leading-relaxed">
-    Discover fragrances from our collection and find
-    the perfect scent for your personality and style.
-  </p>
-
-  <a
-    href="/shop"
-    className="inline-block bg-white text-purple-950 px-8 py-3 rounded-full mt-8 hover:bg-purple-200 transition duration-300"
-  >
-    Explore Our Shop
-  </a>
-
-</div>
 
       
 
