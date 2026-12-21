@@ -39,6 +39,7 @@ export default function About() {
         <div>
             <img
             src={"/images/Perfume.jpeg"}
+            alt="Lavender Dreams Perfume Collection"
             className="w-full rounded-2xl shadow-2xl"></img>
         </div>
 
@@ -65,6 +66,38 @@ export default function About() {
         </div>
         
       </div>
+
+
+    <div className="relative mt-10 overflow-hidden text-center flex items-center justify-center min-h-[800px]">
+ 
+  <img
+    src="/images/Embrace-collection.jpeg"
+    alt="Embrace collection"
+    className="absolute inset-0 w-full h-full object-cover"
+  />
+
+ 
+  <div className="absolute inset-0 bg-black/50 "></div>
+    <div className="absolute inset-0 backdrop-blur-xs "></div>
+ 
+  <div className="relative z-10 px-6 py-16 max-w-3xl mx-auto">
+    <h2 className="text-purple-300 font-bold text-4xl">
+      Discover Embrace
+    </h2>
+
+    <p className="text-gray-200 text-lg mt-6 leading-relaxed">
+      Explore the Embrace collection, one of the featured
+      perfume brands available at Lavender Dreams.
+      Find a fragrance that speaks to you.
+    </p>
+
+    <a  href="/shop"
+    className="inline-block transparent-50 text-purple-100 px-8 py-3 rounded-full mt-8 hover:bg-purple-500 transition duration-200"
+  >
+    Explore Our Collection
+    </a>
+  </div>
+</div>
 
 
       
