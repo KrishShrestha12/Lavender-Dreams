@@ -155,6 +155,31 @@ export default function About() {
 
 
 
+{/* Explore Our Collection */}
+<div className="bg-purple-950 text-center py-20 px-6">
+
+  <p className="text-purple-300 tracking-widest text-sm">
+    FIND YOUR SIGNATURE SCENT
+  </p>
+
+  <h2 className="text-4xl font-bold text-white mt-5">
+    Your Next Favourite Fragrance Awaits
+  </h2>
+
+  <p className="text-purple-200 text-lg max-w-2xl mx-auto mt-6 leading-relaxed">
+    Discover fragrances from our collection and find
+    the perfect scent for your personality and style.
+  </p>
+
+  <a
+    href="/shop"
+    className="inline-block bg-white text-purple-950 px-8 py-3 rounded-full mt-8 hover:bg-purple-200 transition duration-300"
+  >
+    Explore Our Shop
+  </a>
+
+</div>
+
       
 
 
