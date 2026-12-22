@@ -189,7 +189,7 @@ export default function About() {
 
         <div className="border-t border-purple-800 mt-10 pt-6">
             <p className="text-purple-400 text-sm">
-                2026 Lavender Dreams. All rights reserved. 
+                @ 2026 Lavender Dreams. All rights reserved. 
             </p>
         </div>
 
