@@ -98,6 +98,77 @@ export default function About() {
          </div>
     </div>
 
+    <div className="py-20 px-10 bg-white text-center">
+
+        <p className="text-purple-600 tracking-widest text-sm">
+            THE LAVENDER DREAMS EXPERIENCE
+        </p>
+
+        <h2 className="text-4xl font-bold text-purple-950 mt-4">
+            Why Choose Lavender Dreams?
+        </h2>
+
+        <p className="text-gray-600 text-lg max-w-2xl mx-auto mt-5">
+            We believe every fragrance tells a story.
+            Our goal is to help you find a scent that feels truly yours.
+        </p>
+
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-14">
+
+            <div className="bg-purple-100 p-8 rounded-2xl hover:shadow-xl transition duration-200">
+                
+                <h3 className="text-purple-900 text-2xl font-bold">
+                    Signature Scents
+
+                </h3>
+
+                <p>
+                     Explore a carefully selected range of fragrances from different perfume brands.
+
+                </p>
+            </div>
+
+
+            <div className="bg-purple-100 p-8 rounded-2xl hover:shadow-xl transition duration-200">
+               
+                <h3 className="text-purple-900 text-2xl font-bold">
+                    Quality Selection
+
+                </h3>
+
+                <p>
+                     Discover perfumes selected to bring you enjoyable fragrance experiences.
+
+                </p>
+
+
+            </div>
+
+            <div className="bg-purple-100 p-8 rounded-2xl hover:shadow-xl transition duration-200">
+               
+                <h3 className="text-purple-900 text-2xl font-bold">
+                    Every Occasion 
+
+                </h3>
+
+                <p>
+                     Find fragrances for everyday moments and special occasions.
+
+                </p>
+            </div>
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
+
     
 
 
