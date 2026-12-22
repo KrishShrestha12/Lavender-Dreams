@@ -166,7 +166,7 @@ export default function About() {
 
  
  
-    <div className="bg-purple-950 text-centerpx-6 py-16">
+    <div className="bg-purple-950 text-center px-6 py-16">
 
         <h2 className="text-4xl font-bold text-white">
             Lavender Dreams
@@ -176,11 +176,11 @@ export default function About() {
             Where every fragrance tells a story.
         </p>
 
-        <p>
+        <p className="text-purple-600 max-w-xl mx-auto leading-relaxed">
             Discover beautiful fragrances that complement your style and create lasting impressions.
         </p>
 
-        <div>
+        <div className="mt-8">
             <a>
                 Follow us on Instagram
             </a>
