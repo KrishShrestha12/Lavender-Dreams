@@ -160,30 +160,40 @@ export default function About() {
 
 
 
-
-
-
-
         </div>
 
     </div>
 
-    <div>
-        <h2>
+ 
+ 
+    <div className="bg-purple-950 text-centerpx-6 py-16">
 
+        <h2 className="text-4xl font-bold text-white">
+            Lavender Dreams
         </h2>
-        <p>
 
+        <p className="text-purple-300 italic mt-3">
+            Where every fragrance tells a story.
         </p>
 
         <p>
-
+            Discover beautiful fragrances that complement your style and create lasting impressions.
         </p>
-
 
         <div>
-            
+            <a>
+                Follow us on Instagram
+            </a>
         </div>
+
+        
+
+
+
+
+
+
+    </div>
 
     
 
