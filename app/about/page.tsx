@@ -123,7 +123,7 @@ export default function About() {
 
                 </h3>
 
-                <p>
+                <p className="text-gray-600 mt-4 leading-relaxed">
                      Explore a carefully selected range of fragrances from different perfume brands.
 
                 </p>
@@ -137,7 +137,7 @@ export default function About() {
 
                 </h3>
 
-                <p>
+                <p className="text-gray-600 mt-4 leading-relaxed">
                      Discover perfumes selected to bring you enjoyable fragrance experiences.
 
                 </p>
@@ -152,7 +152,7 @@ export default function About() {
 
                 </h3>
 
-                <p>
+                <p className="text-gray-600 mt-4 leading-relaxed">
                      Find fragrances for everyday moments and special occasions.
 
                 </p>
