@@ -168,6 +168,25 @@ export default function About() {
 
     </div>
 
+    <div>
+        <h2>
+
+        </h2>
+        <p>
+
+        </p>
+
+        <p>
+
+        </p>
+
+
+        <div>
+            
+        </div>
+
+    
+
 
     
 
