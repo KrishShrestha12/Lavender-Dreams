@@ -172,19 +172,30 @@ export default function About() {
             Lavender Dreams
         </h2>
 
-        <p className="text-purple-300 italic mt-3">
+        <p className="text-purple-200 italic mt-3">
             Where every fragrance tells a story.
         </p>
 
-        <p className="text-purple-600 max-w-xl mx-auto leading-relaxed">
+        <p className="text-purple-400 max-w-xl mx-auto mt-6 leading-relaxed">
             Discover beautiful fragrances that complement your style and create lasting impressions.
         </p>
 
         <div className="mt-8">
-            <a>
+            <a >
                 Follow us on Instagram
             </a>
         </div>
+
+
+        <div className="border-t border-purple-800 mt-10 pt-6">
+            <p className="text-purple-400 text-sm">
+                2026 Lavender Dreams. All rights reserved. 
+            </p>
+        </div>
+
+
+
+
 
         
 
