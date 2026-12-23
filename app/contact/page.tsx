@@ -62,7 +62,7 @@ export default function Contact() {
                 </p>
 
                 <form className="mt-8">
-                    <label className="block font-semibold mb-21 text-purple-950">
+                    <label className="block font-semibold mb-2 text-purple-950">
                         Your Name 
                     </label>
 
@@ -86,6 +86,12 @@ export default function Contact() {
                 <label className="block font-semibold mb-2 text-purple-950">
                     Your Message
                 </label>
+
+                <input 
+                type="text"
+                placeholder="Enter your message"
+                className="text-gray-600 w-full border border-purple-200 rounded-lg p-15 mb-6">
+                </input>
 
                 
                 </form>
