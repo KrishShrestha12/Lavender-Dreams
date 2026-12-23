@@ -94,6 +94,12 @@ export default function Contact() {
 
                 </textarea>
 
+                <button 
+                type="button"
+                className="bg-purple-700 text-white px-8 py-3 rounded-full hover:bg-purple-950 transition duration-200">
+                    Send Message
+                </button>
+
 
                 
                 </form>
