@@ -19,7 +19,19 @@ export default function Contact() {
 
          </nav>
 
-         
+
+         <div className="text-center py-16 px-6 ">
+
+            <h1 className="text-5xl font-bold text-purple-950">
+                Contact Us 
+            </h1>
+
+            <p className="text-gray-600 text-lg mt-4">
+                We would love to hear from you.
+            </p>
+         </div>
+
+
 
 
 
