@@ -61,6 +61,37 @@ export default function Contact() {
                     Fill out the form below. We would love to hear from you.
                 </p>
 
+                <form className="mt-8">
+                    <label className="block font-semibold mb-21 text-purple-950">
+                        Your Name 
+                    </label>
+
+                    <input 
+                        type="text"
+                        placeholder="Enter your name"
+                        className="text-gray-600 w-full border border-purple-200 rounded-lg p-3 mb-6"></input>
+
+
+                <label className="block font-semibold mb-2 text-purple-950">
+                    Your Email
+                </label>
+
+                <input 
+                type="email"
+                placeholder="Enter your email"
+                className="text-gray-600 w-full border border-purple-200 rounded-lg p-3 mb-6 ">
+                </input>
+
+
+                <label className="block font-semibold mb-2 text-purple-950">
+                    Your Message
+                </label>
+
+                
+                </form>
+
+            
+
             </div>
 
          </div>
