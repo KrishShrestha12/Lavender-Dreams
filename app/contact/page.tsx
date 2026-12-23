@@ -32,6 +32,40 @@ export default function Contact() {
          </div>
 
 
+         <div className="grid grid-cols-1 md:grid-cols-2  gap-10 max-w-6xl mx-auto px-6 pb-20">
+
+            <div className="bg-purple-950 text-white rounded-2xl p-8">
+
+                <h2 className="text-4xl font-bold">
+                    Let's Talk
+
+                </h2>
+
+                <p className="text-purple-200 mt-5 leading-relaxed ">
+                    Have a question about our fragrances?
+                    Want to know more about our collection?
+                    We are always happy to help you find your perfect scent.
+
+                </p>
+
+            </div>
+
+            <div className="bg-white rounded-2xl shadow-lg p-8">
+
+                <h2 className="text-3xl font-bold text-purple-950">
+                    Send Us a Message 
+
+                </h2>
+
+                <p className="text-gray-500 mt-3">
+                    Fill out the form below. We would love to hear from you.
+                </p>
+
+            </div>
+
+         </div>
+
+
 
 
 
