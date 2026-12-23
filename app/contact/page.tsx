@@ -87,11 +87,13 @@ export default function Contact() {
                     Your Message
                 </label>
 
-                <input 
-                type="text"
-                placeholder="Enter your message"
-                className="text-gray-600 w-full border border-purple-200 rounded-lg p-15 mb-6">
-                </input>
+                <textarea
+                    rows={5}
+                    placeholder="Write your message..."
+                    className=" text-gray-600 w-full border border-purple-200 rounded-lg p-3 mb-6 ">
+
+                </textarea>
+
 
                 
                 </form>
