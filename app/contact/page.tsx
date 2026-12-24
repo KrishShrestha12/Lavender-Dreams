@@ -22,7 +22,7 @@ export default function Contact() {
 
          <div className="text-center py-16 px-6 ">
 
-            <h1 className="text-5xl font-bold text-purple-950">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-purple-950">
                 Contact Us 
             </h1>
 
