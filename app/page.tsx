@@ -5,7 +5,7 @@ export default function Home() {
     
     <div className = "min-h-screen bg-cover bg-center "  style={{ fontFamily: "times new roman" , backgroundImage: "url('/images/Perfume.jpeg')"}} > 
 
-      <nav className = "w-full flex justify-between items-center px-10 py-5  ">
+      <nav className = "w-full flex flex-wrap justify-between items-center px-5 md:px-10 py-5 gap-5  ">
         <h2 className="text-2xl font-bold text-purple-900" >
           Lavender Dreams
         </h2>
