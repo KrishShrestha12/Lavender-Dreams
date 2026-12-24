@@ -111,17 +111,17 @@ export default function Contact() {
          </div>
 
 
-         <footer>
+         <footer className="bg-purple-950 text-center text-purple-200 py-10 px-6 ">
 
-            <h2>
+            <h2 className="text-3xl font-bold text-white">
                 Lavender Dreams
             </h2>
 
-            <p>
+            <p className="italic mt-3">
                 A scent full of desire
             </p>
 
-            <p>
+            <p className="text-purple-400 text-sm mt-6">
                 2026 Lavender Dreams. All rights reserved.
             </p>
          </footer>
