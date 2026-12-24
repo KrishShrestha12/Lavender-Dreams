@@ -4,7 +4,7 @@ export default function Contact() {
     <div className="min-h-screen bg-pink-100"
     style={{ fontFamily: "times new roman" }}>
 
-         <nav className = "w-full flex justify-between items-center px-10 py-5  ">
+         <nav className = "w-full flex flex-wrap  justify-between items-center px-4 md:px-10 py-5 gap-5 ">
              <h2 className="text-2xl font-bold text-purple-900" >
                 Lavender Dreams
              </h2>
