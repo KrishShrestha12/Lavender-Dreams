@@ -111,6 +111,24 @@ export default function Contact() {
          </div>
 
 
+         <footer>
+
+            <h2>
+                Lavender Dreams
+            </h2>
+
+            <p>
+                A scent full of desire
+            </p>
+
+            <p>
+                2026 Lavender Dreams. All rights reserved.
+            </p>
+         </footer>
+
+         
+
+
 
 
 
