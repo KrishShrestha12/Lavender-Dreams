@@ -34,7 +34,7 @@ export default function Contact() {
 
          <div className="grid grid-cols-1 md:grid-cols-2  gap-6 md:gap-10 max-w-6xl mx-auto px-4 sm:px-6  pb-12 md:pb-20">
 
-            <div className="bg-purple-950 text-white rounded-2xl p-8">
+            <div className="bg-purple-950 text-white rounded-2xl p-5 sm:p-8">
 
                 <h2 className="text-4xl font-bold">
                     Let's Talk
@@ -50,7 +50,7 @@ export default function Contact() {
 
             </div>
 
-            <div className="bg-white rounded-2xl shadow-lg p-8">
+            <div className="bg-white rounded-2xl shadow-lg p-5 sm:p-8">
 
                 <h2 className="text-3xl font-bold text-purple-950">
                     Send Us a Message 
