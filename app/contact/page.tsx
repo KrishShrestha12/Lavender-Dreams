@@ -32,7 +32,7 @@ export default function Contact() {
          </div>
 
 
-         <div className="grid grid-cols-1 md:grid-cols-2  gap-10 max-w-6xl mx-auto px-6 pb-20">
+         <div className="grid grid-cols-1 md:grid-cols-2  gap-6 md:gap-10 max-w-6xl mx-auto px-4 sm:px-6  pb-12 md:pb-20">
 
             <div className="bg-purple-950 text-white rounded-2xl p-8">
 
