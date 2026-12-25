@@ -21,12 +21,12 @@ export default function page() {
       </nav>
 
          <div>
-        <h1 className="text-5xl font-bold text-purple-900 text-center">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-purple-900 text-center mt-5">
             Our Collection
 
         </h1>
 
-        <p className="text-gray-500 text-5xl text-center mt-4">
+        <p className="text-gray-500 text-xl sm:text-2xl md:text-3xl text-center mt-4">
             Descover your signature scent.
         </p>
 
