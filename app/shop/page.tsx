@@ -86,7 +86,7 @@ export default function page() {
                 </p>
 
                 <div className="mt-4 text-left text-sm text-gray-700">
-                    
+
                     <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary, Calone</p>
                     <p className="mt-2"><b>Heart:</b> Geranium, Neroli, Jasmine, Sandalwood</p>
                     <p className="mt-2"><b>Base:</b> Musk, Cedarwood, Amber, Tobacco, Oakmoss</p>
@@ -117,6 +117,14 @@ export default function page() {
                 <p className="text-gray-600 text-sm mt-1">
                    A crisp, confident fragrance crafted for sharp everyday presence and effortless elegance.
                 </p>
+
+                <div className="mt-4 text-left text-sm text-gray-700">
+
+                    <p><b>Top:</b> Agarwood (Oud), Woody Notes</p>
+                    <p className="mt-2"><b>Heart:</b> Vanilla, Sugar</p>
+                    <p className="mt-2"><b>Base:</b> Incense, Labdanum, Musk, Amber</p>
+                    
+                </div>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
                     Add to cart
