@@ -123,7 +123,7 @@ export default function page() {
                     <p><b>Top:</b> Agarwood (Oud), Woody Notes</p>
                     <p className="mt-2"><b>Heart:</b> Vanilla, Sugar</p>
                     <p className="mt-2"><b>Base:</b> Incense, Labdanum, Musk, Amber</p>
-                    
+
                 </div>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
@@ -150,6 +150,15 @@ export default function page() {
                 <p className="text-gray-600 text-sm mt-1">
                     A smooth, expressive fragrance balancing soft sweetness with modern allu
                 </p>
+
+                <div className="mt-4 text-left text-sm text-gray-700">
+   
+                    <p><b>Top:</b> Bergamot, Lemon Zest, Green Apple</p>
+                    <p className="mt-2"><b>Heart:</b> Rose, Jasmine, Saffron</p>
+                    <p className="mt-2"><b>Base:</b> Oud, Ambergris, Patchouli, White Musk</p>
+                    
+                </div>
+
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
                     Add to cart
