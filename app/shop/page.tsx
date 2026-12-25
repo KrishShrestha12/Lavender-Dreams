@@ -54,7 +54,7 @@ export default function page() {
                     A refreshing fragnace for your everyday moments.
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
+                <div className="mt-8 text-left text-sm text-gray-700">
                     <p><b>Top:</b> Lavender, Cardamom, Artemisia, Bergamot</p>
                     <p className="mt-2"><b>Heart:</b> Tobacco, Cinnamon, Cedar, Iris</p>
                     <p className="mt-2"><b>Base:</b> Vanilla, Musk, Sandalwood, Amber</p>
@@ -224,7 +224,7 @@ export default function page() {
                     <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary, Calone</p>
                     <p className="mt-2"><b>Heart:</b> Geranium, Neroli, Jasmine, Sandalwood</p>
                     <p className="mt-2"><b>Base:</b> Musk, Cedarwood, Amber, Tobacco, Oakmoss</p>
-                    
+
                 </div>
 
                 <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
