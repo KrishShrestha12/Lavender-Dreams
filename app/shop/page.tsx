@@ -32,9 +32,9 @@ export default function page() {
 
 
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 px-12 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 px-4 sm:px-8 lg:px-12 max-w-6xl mx-auto">
 
-            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Mellow-100ml.jpeg"
@@ -65,7 +65,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Amber-100ml.jpeg"
@@ -98,7 +98,7 @@ export default function page() {
             </div>
 
 
-             <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+             <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Royal-20ml.jpeg"
@@ -131,7 +131,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Velvet-20ml.jpeg"
@@ -165,7 +165,7 @@ export default function page() {
                 </button>
             </div>
 
-            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Mellow-20ml.jpeg"
@@ -199,7 +199,7 @@ export default function page() {
             </div>
             
 
-            <div className="bg-purple-200 rounded-2xl shadow-lg p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
+            <div className="bg-purple-200 rounded-2xl shadow-lg p-4 sm:p-5 text-center hover:-translate-y-4 hover:shadow-4xl transition duration-200">
 
                 <img 
                 src= "/images/Magnetic-20ml.jpeg"
