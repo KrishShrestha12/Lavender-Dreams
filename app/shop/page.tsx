@@ -27,7 +27,7 @@ export default function page() {
         </h1>
 
         <p className="text-gray-500 text-xl sm:text-2xl md:text-3xl text-center mt-4">
-            Descover your signature scent.
+            Discover your signature scent.
         </p>
 
 
@@ -39,9 +39,9 @@ export default function page() {
                 <img 
                 src= "/images/Mellow-100ml.jpeg"
                 alt="Meloow 100ml"
-                className="w-full object-contain rounded-xl"></img>
+                className="w-full object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Mellow 100ml
                 </h2>
 
@@ -70,9 +70,9 @@ export default function page() {
                 <img 
                 src= "/images/Amber-100ml.jpeg"
                 alt="Amber 100ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full  object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Amber 100ml
                 </h2>
 
@@ -103,9 +103,9 @@ export default function page() {
                 <img 
                 src= "/images/Royal-20ml.jpeg"
                 alt="Royal 20ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full  object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Royal 20ml
                 </h2>
 
@@ -136,9 +136,9 @@ export default function page() {
                 <img 
                 src= "/images/Velvet-20ml.jpeg"
                 alt="Velvet 20ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full  object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Velvet 20ml
                 </h2>
 
@@ -170,9 +170,9 @@ export default function page() {
                 <img 
                 src= "/images/Mellow-20ml.jpeg"
                 alt="Mellow 20ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full  object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Mellow 20ml
                 </h2>
 
@@ -204,9 +204,9 @@ export default function page() {
                 <img 
                 src= "/images/Magnetic-20ml.jpeg"
                 alt="Magnetic 20ml"
-                className="w-full  object-contain rounded-xl"></img>
+                className="w-full  object-contain rounded-xl mx-auto"></img>
 
-                <h2 className="text-gray-700 mt-3">
+                <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Magnetic 20ml
                 </h2>
 
