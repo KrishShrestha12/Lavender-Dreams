@@ -39,7 +39,7 @@ export default function page() {
                 <img 
                 src= "/images/Mellow-100ml.jpeg"
                 alt="Meloow 100ml"
-                className="w-full object-contain rounded-xl mx-auto"></img>
+                className="w-full object-contain rounded-xl mx-auto transition-transform duration-300 hover:scale-105"></img>
 
                 <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Mellow 100ml
@@ -60,7 +60,7 @@ export default function page() {
                     <p className="mt-2"><b>Base:</b> Vanilla, Musk, Sandalwood, Amber</p>
                 </div>
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-200">
                     Add to cart
                 </button>
             </div>
@@ -70,7 +70,7 @@ export default function page() {
                 <img 
                 src= "/images/Amber-100ml.jpeg"
                 alt="Amber 100ml"
-                className="w-full  object-contain rounded-xl mx-auto"></img>
+                className="w-full  object-contain rounded-xl mx-auto  transition-transform duration-300 hover:scale-105"></img>
 
                 <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Amber 100ml
@@ -92,7 +92,7 @@ export default function page() {
                     <p className="mt-2"><b>Base:</b> Musk, Cedarwood, Amber, Tobacco, Oakmoss</p>
                 </div>
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-300">
                     Add to cart
                 </button>
             </div>
@@ -103,7 +103,7 @@ export default function page() {
                 <img 
                 src= "/images/Royal-20ml.jpeg"
                 alt="Royal 20ml"
-                className="w-full  object-contain rounded-xl mx-auto"></img>
+                className="w-full  object-contain rounded-xl mx-auto  transition-transform duration-300 hover:scale-105"></img>
 
                 <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Royal 20ml
@@ -126,7 +126,7 @@ export default function page() {
 
                 </div>
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-300">
                     Add to cart
                 </button>
             </div>
@@ -136,7 +136,7 @@ export default function page() {
                 <img 
                 src= "/images/Velvet-20ml.jpeg"
                 alt="Velvet 20ml"
-                className="w-full  object-contain rounded-xl mx-auto"></img>
+                className="w-full  object-contain rounded-xl mx-auto  transition-transform duration-300 hover:scale-105 "></img>
 
                 <h2 className="text-purple-900 font-bold text-xl mt-3">
                     Velvet 20ml
@@ -159,7 +159,7 @@ export default function page() {
                 </div>
 
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-300">
                     Add to cart
                 </button>
             </div>
@@ -169,7 +169,7 @@ export default function page() {
                 <img 
                 src= "/images/Mellow-20ml.jpeg"
                 alt="Mellow 20ml"
-                className="w-full  object-contain rounded-xl mx-auto"></img>
+                className="w-full  object-contain rounded-xl mx-auto  transition-transform duration-300 hover:scale-105"></img>
 
                 <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Mellow 20ml
@@ -192,7 +192,7 @@ export default function page() {
 
                 </div>
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-300">
                     Add to cart
                 </button>
             </div>
@@ -203,7 +203,7 @@ export default function page() {
                 <img 
                 src= "/images/Magnetic-20ml.jpeg"
                 alt="Magnetic 20ml"
-                className="w-full  object-contain rounded-xl mx-auto"></img>
+                className="w-full  object-contain rounded-xl mx-auto  transition-transform duration-300 hover:scale-105"></img>
 
                 <h2 className="text-purple-900 text-xl font-bold mt-3">
                     Magnetic 20ml
@@ -226,7 +226,7 @@ export default function page() {
 
                 </div>
 
-                <button className="bg-purple-600 text-white px-6 py-3 rounded-full mt-4 hover:bg-purple-900 transition duration-200">
+                <button className="bg-purple-800 text-white px-6 py-3 rounded-full mt-5 font-semibold hover:bg-purple-950 hover:scale-105 transition duration-300">
                     Add to cart
                 </button>
             </div>
