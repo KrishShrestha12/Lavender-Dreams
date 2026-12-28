@@ -8,7 +8,7 @@ export default function About() {
         </h2>
 
         <div className= "flex gap-8 text-lg text-gray-500 font-lg" >
-          <a href="#" className= "hover:text-purple-900 transition duration-200"> Home </a>
+          <a href="/" className= "hover:text-purple-900 transition duration-200"> Home </a>
           <a href="/shop" className= "hover:text-purple-900 transition duration-200"> Shop </a>
           <a href="/about" className= "hover:text-purple-900 transition duration-200"> About </a>
           <a href="/contact" className= "hover:text-purple-900 transition duration-200">  Contact </a>

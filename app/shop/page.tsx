@@ -9,7 +9,7 @@ export default function page() {
           Lavender Dreams
         </h2>
 
-        <div className= "flex gap-8 text-lg text-white font-lg" >
+        <div className= "flex gap-8 text-lg text-purple-950 font-lg" >
           <a href="/" className= "hover:text-purple-900 transition duration-200"> Home </a>
           <a href="/shop" className= "hover:text-purple-900 transition duration-200"> Shop </a>
           <a href="/about" className= "hover:text-purple-900 transition duration-200"> About </a>
