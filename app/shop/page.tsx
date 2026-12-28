@@ -50,11 +50,11 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
-                    A refreshing fragnace for your everyday moments.
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
+                    A refreshing and elegant fragrance for your everyday moments, leaving you feeling fresh and confident.
                 </p>
 
-                <div className="mt-8 text-left text-sm text-gray-700">
+                <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
                     <p><b>Top:</b> Lavender, Cardamom, Artemisia, Bergamot</p>
                     <p className="mt-2"><b>Heart:</b> Tobacco, Cinnamon, Cedar, Iris</p>
                     <p className="mt-2"><b>Base:</b> Vanilla, Musk, Sandalwood, Amber</p>
@@ -81,13 +81,13 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
                     A rich, golden-warm fragrance that wraps you in deep comfort and timeless elegance.
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
+               <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
 
-                    <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary, Calone</p>
+                    <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary</p>
                     <p className="mt-2"><b>Heart:</b> Geranium, Neroli, Jasmine, Sandalwood</p>
                     <p className="mt-2"><b>Base:</b> Musk, Cedarwood, Amber, Tobacco, Oakmoss</p>
                 </div>
@@ -114,11 +114,11 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
                    A crisp, confident fragrance crafted for sharp everyday presence and effortless elegance.
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
+               <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
 
                     <p><b>Top:</b> Agarwood (Oud), Woody Notes</p>
                     <p className="mt-2"><b>Heart:</b> Vanilla, Sugar</p>
@@ -147,12 +147,11 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
                     A smooth, expressive fragrance balancing soft sweetness with modern allu
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
-   
+                <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
                     <p><b>Top:</b> Bergamot, Lemon Zest, Green Apple</p>
                     <p className="mt-2"><b>Heart:</b> Rose, Jasmine, Saffron</p>
                     <p className="mt-2"><b>Base:</b> Oud, Ambergris, Patchouli, White Musk</p>
@@ -181,11 +180,11 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
                     A warm, golden-toned scent that blends relaxed comfort with quiet refinement.
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
+                <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
     
                     <p><b>Top:</b> Lavender, Cardamom, Artemisia, Bergamot</p>
                     <p className="mt-2"><b>Heart:</b> Tobacco, Cinnamon, Cedar, Iris</p>
@@ -215,13 +214,13 @@ export default function page() {
 
                 </p>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
                     A bold, captivating fragrance built to turn heads and leave a lasting trail.
                 </p>
 
-                <div className="mt-4 text-left text-sm text-gray-700">
+                <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
     
-                    <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary, Calone</p>
+                    <p><b>Top:</b> Mint, Lavender, Coriander, Green Notes, Rosemary</p>
                     <p className="mt-2"><b>Heart:</b> Geranium, Neroli, Jasmine, Sandalwood</p>
                     <p className="mt-2"><b>Base:</b> Musk, Cedarwood, Amber, Tobacco, Oakmoss</p>
 
