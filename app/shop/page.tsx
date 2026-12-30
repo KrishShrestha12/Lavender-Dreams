@@ -84,7 +84,7 @@ export default function page() {
                 </p>
 
                 <p className="text-gray-600 text-sm mt-2 leading-relaxed">
-                    A rich, golden warm fragrance that wraps you in deep comfort and timeless elegance.
+                    A rich, golden-warm fragrance that wraps you in deep comfort and timeless elegance.
                 </p>
 
                <div className="mt-5 text-left text-sm text-gray-700 leading-relaxed border-t border-purple-300 pt-3">
