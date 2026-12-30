@@ -48,7 +48,7 @@ export default function page() {
                 
 
                 <p className="text-purple-800 text-m mt-1">
-                    Rs. 2000
+                    Rs. 1999
 
                 </p>
 
@@ -112,7 +112,7 @@ export default function page() {
                 </h2>
 
                 <p className="text-purple-800 text-m mt-1">
-                    Rs. 500
+                    Rs. 499
 
                 </p>
 
